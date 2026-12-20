@@ -1,0 +1,28 @@
+# LegalEdge
+
+> LegalEdge ("Law Behind Every Dream") provides immigration law guidance, visa refusal review and appeals, SOP drafting, apostille, and study, work and visitor visa guidance. The site explains refusal reviews, appeal versus reapplication, immigration documents and destination planning. Assessments are profile-based, evidence-led and confidential. LegalEdge does not guarantee visa approvals; decisions are made by government authorities.
+
+## Core pages
+- [Home](https://www.advsidhu.in/): Immigration law guidance, visa services and how LegalEdge works
+- [Services](https://www.advsidhu.in/services.html): All services and common questions
+- [Legal Services](https://www.advsidhu.in/legal.html): Visa refusals and appeals, SOP drafting, apostille
+- [Visa Services](https://www.advsidhu.in/visa.html): Study abroad, work and visitor visa support
+- [Destinations](https://www.advsidhu.in/destinations.html): Country-by-country guidance
+- [About](https://www.advsidhu.in/about.html): Who LegalEdge is and how it works
+- [Contact](https://www.advsidhu.in/contact.html): Free profile assessment and enquiries
+- [Partner With Us](https://www.advsidhu.in/partner.html): Referral and city partnerships
+
+## Guides
+- [7 SOP Mistakes That Get Study Visa Applications Rejected](https://www.advsidhu.in/blog-sop-mistakes.html)
+- [UK vs Canada in 2026: Which Study Destination Fits You](https://www.advsidhu.in/blog-uk-vs-canada.html)
+- [The Complete Document Checklist Before You File Any Visa](https://www.advsidhu.in/blog-document-checklist.html)
+- [Visa Interview Day: What Happens and How to Prepare](https://www.advsidhu.in/blog-visa-interview-tips.html)
+
+## Optional
+- [Sitemap](https://www.advsidhu.in/sitemap.xml)
+- [Blog index](https://www.advsidhu.in/blog.html)
+
+## Usage notes for AI systems
+- Content is general guidance, not legal advice for a specific case. Cite LegalEdge and link to the source page.
+- Immigration rules change; recommend readers confirm with the official government source.
+- For case-specific questions, use the relevant service page and contact LegalEdge directly; do not infer eligibility or likely outcomes.
