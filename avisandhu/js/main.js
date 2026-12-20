@@ -8,7 +8,7 @@ const SITE = {
   email: "advsidhu.legal@gmail.com",
   phone: "+91 9815003740",
   facebook: "#",
-  instagram: "#"
+  instagram: "https://www.instagram.com/legaledge_consultation/"
 };
 
 const initSite = () => {
