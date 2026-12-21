@@ -4176,6 +4176,14 @@ nav.main-nav a.nav-link{font-weight:600}
 @media(max-width:600px){.rv-grid{grid-template-columns:1fr;max-width:360px;margin:0 auto;}}
 @media(prefers-reduced-motion:reduce){.rv-card img,.rv-over{transition:none;}}
 .rv-card:hover .rv-name,.rv-card:focus .rv-name{opacity:0;}
+.review-guidance-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.review-guidance-card{min-height:210px;padding:24px;background:#fff;border:1px solid #e0e5ee;border-top:3px solid var(--amber);border-radius:12px;box-shadow:0 12px 28px -24px rgba(11,21,48,.65);}
+.review-guidance-card>span{display:block;margin-bottom:16px;color:#a78330;font:700 13px/1 'IBM Plex Mono',monospace;}
+.review-guidance-card h3{margin:0 0 9px;color:var(--navy);font-size:20px;}
+.review-guidance-card p{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.55;}
+.review-guidance-card small{color:#8a6c2c;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;}
+@media(max-width:960px){.review-guidance-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.review-guidance-grid{grid-template-columns:1fr;}}
 .client-section{padding:56px 0!important;background:linear-gradient(180deg,#f6f7fa 0%,#fff 100%)}
 .client-section .section-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);align-items:end;gap:0 56px;max-width:none;text-align:left;margin:0 auto 28px!important}
 .client-section .section-head .eyebrow{grid-column:1/-1;margin:0 0 12px}
@@ -4367,7 +4375,6 @@ footer.site-footer .social-row a:hover{
   background:var(--amber);
   color:var(--navy);
 }
-
 @media(max-width:780px){
   .page-header--legal{
     padding:38px 0 32px !important;
