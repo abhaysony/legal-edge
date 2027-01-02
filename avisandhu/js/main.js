@@ -5,7 +5,7 @@
 // ---- Site contact config (EDIT THESE with your real details) ----
 const SITE = {
   whatsappNumber: "919815003740",
-  email: "advsidhu.legal@gmail.com",
+  email: "consult@advsidhu.in",
   phone: "+91 9815003740",
   facebook: "#",
   instagram: "https://www.instagram.com/legaledge_consultation/"
